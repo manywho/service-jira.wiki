@@ -7,6 +7,3 @@ JIRA Service
 - [[Install]]
 - [[Features]]
 - [[Types]]
-- [[Actions]]
-- [[Code]]
-- [[How Tos |HowTos]]
