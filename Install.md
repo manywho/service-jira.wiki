@@ -5,7 +5,7 @@ To install the service, you will need the URL of a JIRA instance, and both a use
 
 **Connection URI**
 
-`https://services.manywho.com/api/jira/2`
+`https://services-staging.manywho.com/api/jira/2`
 
 **Configuration Values**
 
